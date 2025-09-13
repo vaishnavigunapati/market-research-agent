@@ -1,0 +1,13 @@
+{
+    "company": "Walmart",
+    "industry": "Retail",
+    "offerings": [
+        "E-commerce",
+        "Logistics",
+        "Retail stores"
+    ],
+    "focus_areas": [
+        "Customer experience",
+        "Supply chain optimization"
+    ]
+}
